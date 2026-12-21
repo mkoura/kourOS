@@ -25,6 +25,7 @@ cp -avf "/ctx/system_files"/. /
 LAYERED_PACKAGES=(
   ansible
   bat
+  et
   expect
   fd-find
   foot
